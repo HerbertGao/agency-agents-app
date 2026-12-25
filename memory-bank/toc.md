@@ -15,3 +15,5 @@
 - `tasks/2026-06/` — monthly README + per-task docs (Phase 0 fork, Phase 1 corpus+discover, etc.).
 - `tasks/2026-08/` — monthly README + Pi Subagent support task record.
 - [tasks/2026-09/README.md](tasks/2026-09/README.md) — September 2026 (AppImage child-env fix; the release backlog)
+- [tasks/2026-10/README.md](tasks/2026-10/README.md) — October 2026 (v0.3.2, Windows signing, PR Check, catalog
+  files the app can't read)
