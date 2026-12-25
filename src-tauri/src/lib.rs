@@ -46,7 +46,7 @@ use commands::*;
 // at startup; keep both in sync. The plugin parses Tauri's base64-of-
 // minisign-blob format directly — what you see here is exactly what
 // `tauri signer generate -w …` printed.
-const UPDATER_PUBKEY: &str = "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDQzN0FFQkUxMjI5NEMwN0IKUldSN3dKUWk0ZXQ2UXlOU3o0SXVSclFXS09JZms3OE9abTE2MjFwTlV0ejNGVEFvc1ppWEw1MlgK";
+const UPDATER_PUBKEY: &str = "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IEE1NkQwNDRDRUVDOTQ5OTYKUldTV1NjbnVUQVJ0cFlIWGYzZm9ESDlPY2ExOVZFVFFvTWZXWVY3VGptakgxdUV6eUorVTc2THIK";
 
 pub fn updater_pubkey() -> &'static str {
     UPDATER_PUBKEY
