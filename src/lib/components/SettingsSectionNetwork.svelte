@@ -52,7 +52,8 @@
         allowed: !paranoid,
       },
       {
-        label: "agencyagents.app",
+        label:
+          "github.com · release-assets.githubusercontent.com",
         desc: i18n.t("network.updaterDesc"),
         allowed: !paranoid,
       },
