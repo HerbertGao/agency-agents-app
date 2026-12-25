@@ -33,7 +33,7 @@ use commands::*;
 //
 // The matching public key the command prints is what goes here.
 // Keep the private key chmod 600 outside the repo — it's the only
-// thing standing between a compromised agencyagents.app and a
+// thing standing between a compromised update feed and a
 // malicious binary push.
 //
 // Real minisign public key. The matching private key lives at
@@ -46,7 +46,7 @@ use commands::*;
 // at startup; keep both in sync. The plugin parses Tauri's base64-of-
 // minisign-blob format directly — what you see here is exactly what
 // `tauri signer generate -w …` printed.
-const UPDATER_PUBKEY: &str = "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IEFCRjVBRkQ4ODhFRDI5QkQKUldTOUtlMkkySy8xcTlyRnNjM1pkMy9sc2NkMzdOOVlhTEd5OTVoNFIwWDI4VUROUGhVbFNuMzMK";
+const UPDATER_PUBKEY: &str = "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDQzN0FFQkUxMjI5NEMwN0IKUldSN3dKUWk0ZXQ2UXlOU3o0SXVSclFXS09JZms3OE9abTE2MjFwTlV0ejNGVEFvc1ppWEw1MlgK";
 
 pub fn updater_pubkey() -> &'static str {
     UPDATER_PUBKEY
